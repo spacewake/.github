@@ -6,6 +6,6 @@
 - **Or fight it out:** dogfights online, joined with a short code
 - **Our own engine,** written in Rust for the chip in the headset
 
-In development. See the film at [spacewakegame.com](https://spacewakegame.com), and how the game grows, experiment by experiment, in [the labs](https://spacewakegame.com/labs/).
+Coming soon to Quest 3. See the film at [spacewakegame.com](https://spacewakegame.com), and how the game grows, experiment by experiment, in [the labs](https://spacewakegame.com/labs/).
 
 <sub>The game's code is private.</sub>
